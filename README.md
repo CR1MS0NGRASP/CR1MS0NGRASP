@@ -1,5 +1,5 @@
 <p align="center"> 
-<img height="20%" width="70%"  src="https://litter.catbox.moe/gaqy1ru146yb29p0.png">
+<img height="20%" width="70%"  src="https://files.catbox.moe/uiaj7d.png">
 </p>
 <p align="center">
 𝕭𝖞 𝖙𝖍𝖊 𝖙𝖎𝖒𝖊 𝕴’𝖒 𝖙𝖍𝖗𝖔𝖚𝖌𝖍 𝖜𝖎𝖙𝖍 𝖙𝖍𝖊𝖒, 𝖙𝖍𝖊 𝖈𝖔𝖕𝖘 𝖜𝖔𝖓’𝖙 𝖇𝖊 𝖆𝖇𝖑𝖊 𝖙𝖔 𝖎𝖉𝖊𝖓𝖙𝖎𝖋𝖞 𝖙𝖍𝖊 𝖇𝖔𝖉𝖞.
@@ -10,10 +10,10 @@
 <p align="center">
    𝕿𝕳𝕰 𝕯𝕽𝕴𝕱𝕿𝕰𝕽
   </p>
-<img height="100%" width="90%"  src="https://litter.catbox.moe/803q6dhaq4ngnzi0.png">
+<img height="100%" width="90%"  src="https://files.catbox.moe/pxtl76.png">
   </p>
 <p align="center">
 𝕾𝖙𝖆𝖑𝖐𝖊𝖗 ༺𓆩༒︎𓆪༻ 𝕭𝖑𝖔𝖔𝖉𝖙𝖍𝖎𝖗𝖘𝖙𝖞༺𓆩༒︎𓆪༻𝕮𝖗𝖚𝖊𝖑
 <p align="center"> 
-<img height="20%" width="70%"  src="https://litter.catbox.moe/1clx870uyrjdffst.png">
+<img height="20%" width="70%"  src="https://files.catbox.moe/itvq7m.png">
 </p>
